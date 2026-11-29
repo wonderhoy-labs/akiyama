@@ -100,7 +100,7 @@ dependencies {
 	androidTestImplementation(platform("androidx.compose:compose-bom:2026.09.00"))
 	androidTestImplementation("androidx.compose.ui:ui-test-junit4")
 	// Compose's test library brings an older one, which can't run on recent versions of Android.
-	androidTestImplementation("androidx.test.espresso:espresso-core:3.8.0-alpha03")
-	androidTestImplementation("androidx.test:runner:1.8.0-alpha03")
+	androidTestImplementation("androidx.test.espresso:espresso-core:3.8.0-alpha04")
+	androidTestImplementation("androidx.test:runner:1.8.0-alpha04")
 	debugImplementation("androidx.compose.ui:ui-test-manifest")
 }
